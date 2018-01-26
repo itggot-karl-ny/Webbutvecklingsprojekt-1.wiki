@@ -8,3 +8,16 @@ Det va svårt att lära mig hur github fungerar hemifrån eftersom jag var sjuk.
 
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag börja med min css och html fil och försöka få en bra header och eventuellt nav.
+
+
+# 2018-01-26
+## Vad har jag gjort idag
+* förminskat en bild i photoshop och lagt in den i min header
+* Lagt in alla mina länkar i min header/nav
+* hittat en icon för att ha till min meny
+
+## Vad har du lärt dig/vad va svårt?
+Att få text-decoration: none; att fungera men det funkade till slut. Det var också svårt att få min meny att fungera så att jag fick alternativ när man klickar på den.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag försöka fixa min meny, få min ikon och text att vara på samma höjd, välja relevanta färger och sätta in mina artiklar.
