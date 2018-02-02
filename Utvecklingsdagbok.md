@@ -21,3 +21,18 @@ Att få text-decoration: none; att fungera men det funkade till slut. Det var oc
 
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag försöka fixa min meny, få min ikon och text att vara på samma höjd, välja relevanta färger och sätta in mina artiklar.
+
+# 2018-02-2
+## Vad har jag gjort idag
+* lagt till artiklar
+* fått till en meny
+* Valt bättre färger
+* återanpassat min bild och lagt den i en elipse
+* mobilanpassat
+* lagt till footer med uppgifter
+
+## Vad har du lärt dig/vad va svårt?
+Det var svårt att få rätt anpassning i mobilen och få en bra skala på min bild i mobilen. Det var också svårt att få meny knappen att hovera med rätt dimensioner.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag tillslut fixa mina dimensioner på min hover dropdown samt att börja lägga in resterande sidor som finns i min meny.
