@@ -36,3 +36,16 @@ Det var svårt att få rätt anpassning i mobilen och få en bra skala på min b
 
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag tillslut fixa mina dimensioner på min hover dropdown samt att börja lägga in resterande sidor som finns i min meny.
+
+# 2018-02-09
+## Vad har jag gjort idag
+* Ändrat och fixat min menyknapp med javascript
+* Lagt in nya dimensioner på min mobilanpassade sida
+* Bytt till fadade färger i min header
+
+## Vad har du lärt dig/vad va svårt?
+Det va svårt att få headerknapparna inte inte ändra storlek när man klickar på menyknappen. Det var också svårt att få rätt storleksanpassning på mobilsidan.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag fortsätta justera min mobilanpassade sida och påbörja de andra sidorna.
+
