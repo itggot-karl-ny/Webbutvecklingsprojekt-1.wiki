@@ -49,3 +49,14 @@ Det va svårt att få headerknapparna inte inte ändra storlek när man klickar 
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag fortsätta justera min mobilanpassade sida och påbörja de andra sidorna.
 
+# 2018-02-18
+## Vad har jag gjort idag
+* Gjort ny html och css till "om oss" länkenI
+* Lagt in nya mått för artiklar och bilder
+* anpassad bilder till rätt storlek i Photoshop både för mobilanpassad och vanliga sidan.
+
+## Vad har du lärt dig/vad va svårt?
+Det va svårt att få rätt mått på mina grids till den nya sidan.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag föröka fixa så min meny inte byter rad när man man ändrar zoom på sidan. Jag ska också börja på inloggnings sidan.
