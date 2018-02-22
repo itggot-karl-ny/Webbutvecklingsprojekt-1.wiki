@@ -51,7 +51,7 @@ Nästa gång ska jag fortsätta justera min mobilanpassade sida och påbörja de
 
 # 2018-02-18
 ## Vad har jag gjort idag
-* Gjort ny html och css till "om oss" länkenI
+* Gjort ny html och css till "om oss" länken
 * Lagt in nya mått för artiklar och bilder
 * anpassad bilder till rätt storlek i Photoshop både för mobilanpassad och vanliga sidan.
 
@@ -60,3 +60,16 @@ Det va svårt att få rätt mått på mina grids till den nya sidan.
 
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag föröka fixa så min meny inte byter rad när man man ändrar zoom på sidan. Jag ska också börja på inloggnings sidan.
+
+
+# 2018-02-22
+## Vad har jag gjort idag
+* Gjort ny html och css till "inlogg" länken.
+* Lagt in nya mått för artiklar, inputs och knappar för mobil och dator.
+* ändrat stavningsfel och anpassat om måtten i media querry.
+
+## Vad har du lärt dig/vad va svårt?
+Att få att input knapparna samt de vanliga knapparna fyller hela diven. Det va också svårt att få min drop att inte byta rader när man zoomar in och ut.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag föröka fixa så min meny inte byter rad när man man ändrar zoom på sidan eftersom jag hade svårigheter med det idag. Jag ska också börja på kontaktuppgifts-sidan.
