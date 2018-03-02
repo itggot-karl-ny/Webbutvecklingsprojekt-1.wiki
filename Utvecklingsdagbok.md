@@ -73,3 +73,20 @@ Att få att input knapparna samt de vanliga knapparna fyller hela diven. Det va 
 
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag föröka fixa så min meny inte byter rad när man man ändrar zoom på sidan eftersom jag hade svårigheter med det idag. Jag ska också börja på kontaktuppgifts-sidan.
+
+# 2018-03-02
+## Vad har jag gjort idag
+* indenterat koden
+* lagt till html och css för kontaktsidan
+* anpassat storlek för min meny och flyttat länkarna åt vänster
+* photoshopat bild på kontaktsidan, för mobilstorlek och dator
+* anpassat pilen så den passar i rätt storlek för både mobil och dator
+* Jag är i princip klar
+
+## Vad har du lärt dig/vad va svårt?
+Att få ikoner att byta storlek i mobil när man skiftar.
+
+## Vad ska du göra nästa gång?
+Jag är typ klar. Det jag kan försöka göra är att anpassa om min media-query
+så sidan funkar i landskapsläge.
+
