@@ -90,3 +90,15 @@ Att få ikoner att byta storlek i mobil när man skiftar.
 Jag är typ klar. Det jag kan försöka göra är att anpassa om min media-query
 så sidan funkar i landskapsläge.
 
+# 2018-03-07
+## Vad har jag gjort idag
+* Raderat ickefunktionell del i css och javascrpit
+* infogat alla uppdaterade layouts
+* Nu är jag klar
+
+## Vad har du lärt dig/vad va svårt?
+Inget, har inte skapat något nytt.
+
+## Vad ska du göra nästa gång?
+Njuta över att sidan är klar.
+
