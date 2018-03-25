@@ -102,3 +102,19 @@ Inget, har inte skapat något nytt.
 ## Vad ska du göra nästa gång?
 Njuta över att sidan är klar.
 
+# 2018-03-23
+## Vad har jag gjort idag
+* Sammanfogat alla css-filer till en css-fil
+* Ändrat så alla klasser har olika namn
+* Konverterat till stasis
+* Lagt in PS bilder med lagermaskar
+* Lagt in original bilderna
+* Spelat in en demonstrationsvideo
+
+## Vad har du lärt dig/vad va svårt?
+Det va svårt att få mina media queries att fungera eftersom det hade olika mått så jag var tvungen att ha 4 st olika i css filen. Detta är något jag ska tänka på att inte ändra i nästa projekt. ShareX programmet hackade också till.
+
+## Vad ska du göra nästa gång?
+Eventuellt korrigera lite mer om jag får tid över men den är så gott som klar.
+
+
